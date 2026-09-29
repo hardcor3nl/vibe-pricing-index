@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and link to the canonical page."
+type: dataset
+title: "AI Coding Tool Pricing Index"
+version: "2026-09-29"
+date-released: "2026-09-29"
+license: CC-BY-4.0
+url: "https://vibecodingintel.com/pricing/"
+abstract: "Plan prices, allowances and limits for 12 AI app builders and AI coding editors or agents, read from each vendor's own pricing page or documentation and dated. Prices are list prices in USD. A field is null when the source did not state it; prices are never extrapolated. The effective monthly cost for a solo builder is a derived plan price under stated assumptions, not a prediction of usage cost."
+keywords:
+  - "AI coding tool pricing"
+  - "AI app builder pricing"
+  - "vibe coding tools"
+  - "Cursor pricing"
+  - "Copilot pricing"
+authors:
+  - name: "Vibe Coding Intel editorial"
+    website: "https://vibecodingintel.com/"

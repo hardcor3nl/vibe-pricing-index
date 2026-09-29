@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "tool",
+      "category",
+      "pricingPage",
+      "plans",
+      "checked",
+      "verificationStatus"
+    ],
+    "properties": {
+      "tool": {
+        "type": "string"
+      },
+      "category": {
+        "enum": [
+          "ai-app-builder",
+          "ai-code-editor"
+        ]
+      },
+      "pricingPage": {
+        "type": "string",
+        "format": "uri"
+      },
+      "checked": {
+        "type": "string",
+        "format": "date"
+      },
+      "verificationStatus": {
+        "type": "string"
+      },
+      "effectiveMonthlySoloBuilder": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "plans": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "name",
+            "monthlyPrice",
+            "currency",
+            "source"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "monthlyPrice": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "annualMonthlyPrice": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "currency": {
+              "type": "string"
+            },
+            "allowance": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "allowanceUnitMeaning": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "freeTier": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "overage": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "hostingIncluded": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "customDomainFromPlan": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "teamSeats": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "notableLimits": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source": {
+              "type": "string",
+              "format": "uri"
+            }
+          }
+        }
+      }
+    }
+  }
+}
