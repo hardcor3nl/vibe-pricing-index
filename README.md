@@ -1,18 +1,18 @@
 # AI Coding Tool Pricing Index
 
-Plan prices, allowances and limits for 12 AI app builders and AI coding editors or agents, read from each vendor's own pricing page or documentation and dated. Prices are list prices in USD. A field is null when the source did not state it; prices are never extrapolated. The effective monthly cost for a solo builder is a derived plan price under stated assumptions, not a prediction of usage cost.
+Plan prices, allowances and limits for 16 AI app builders and AI coding editors or agents, read from each vendor's own pricing page or documentation and dated. Prices are list prices in USD. A field is null when the source did not state it; prices are never extrapolated. The effective monthly cost for a solo builder is a derived plan price under stated assumptions, not a prediction of usage cost.
 
 - Canonical page: https://vibecodingintel.com/pricing/
 - Statistics computed from this dataset: https://vibecodingintel.com/pricing/statistics/
-- Version: 2026-09-29 (the date the data was last checked)
+- Version: 2026-12-25 (the date the data was last checked)
 - Publisher: Vibe Coding Intel editorial, an independent research publication at https://vibecodingintel.com
-- Size: 12 tools, 42 plans
+- Size: 16 tools, 71 plans
 
 ## Files
 
 | File | Contents |
 |---|---|
-| `vibe-pricing-index.csv` | CSV, UTF-8. One row per plan. 42 rows. |
+| `vibe-pricing-index.csv` | CSV, UTF-8. One row per plan. 71 rows. |
 | `vibe-pricing-index.json` | The full dataset as JSON, including nested fields. |
 | `schema.json` | JSON Schema for the main file. |
 | `METHOD.md` | How the data was compiled and derived. |
@@ -30,7 +30,7 @@ Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecomm
 
 ## Cite
 
-Vibe Coding Intel editorial. (2026). *AI Coding Tool Pricing Index* (Version 2026-09-29) [Data set]. Vibe Coding Intel. https://vibecodingintel.com/pricing/
+Vibe Coding Intel editorial. (2026). *AI Coding Tool Pricing Index* (Version 2026-12-25) [Data set]. Vibe Coding Intel. https://vibecodingintel.com/pricing/
 
 Machine-readable citation: see `CITATION.cff`.
 
